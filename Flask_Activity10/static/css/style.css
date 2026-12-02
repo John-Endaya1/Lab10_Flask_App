@@ -1,0 +1,90 @@
+
+body {
+    background-color: #F8F8F8;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 16px;
+    color: #44443B;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    padding: 20px;
+    background: #9B806E;
+    text-align: center;
+    color: #44443B;
+}
+
+nav {
+    background-color: #44443B;
+    padding: 12px;
+    text-align: center;
+}
+
+nav a {
+    color: #EC7A1C;
+    text-decoration: none;
+    margin-right: 15px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+    color: #FFA500;
+}
+
+main {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 8px;
+}
+
+form div {
+    margin-bottom: 12px;
+}
+
+input {
+    padding: 8px;
+    margin-top: 5px;
+    width: 250px;
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+.btn {
+    background-color: #90462C;
+    color: #E6E4E0;
+    border: none;
+    padding: 8px 16px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.btn:hover {
+    background-color: #EC7A1C;
+}
+
+.delete-btn {
+    background-color: #B22222;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.inline-form {
+    display: inline;
+}
+
+.flash-message {
+    color: #B22222;
+    font-weight: bold;
+}
+
+footer {
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+}
